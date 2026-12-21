@@ -1,5 +1,5 @@
 # build stage
-FROM alpine:3.25.0 AS builder
+FROM alpine:3.25.1 AS builder
 
 ARG UPX_VERSION
 ENV LDFLAGS=-static
